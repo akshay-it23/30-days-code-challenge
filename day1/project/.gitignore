@@ -1,0 +1,16 @@
+# Ignore node modules (dependencies)
+
+node_modules/
+
+# Logs
+
+npm-debug.log*
+
+# Environment files
+
+.env
+
+# Build output
+
+dist/
+build/
